@@ -1,0 +1,25 @@
+{
+  "title": "Fix Service Permission",
+  "description": "Fix script execution permission and verify execution",
+  "difficulty": "beginner",
+  "time": "5 minutes",
+  "details": {
+    "intro": {
+      "text": "intro.md",
+      "background": "background.sh"
+    },
+    "steps": [
+      {
+        "title": "Fix and Run",
+        "text": "step1.md",
+        "verify": "verify.sh"
+      }
+    ],
+    "finish": {
+      "text": "finish.md"
+    }
+  },
+  "backend": {
+    "imageid": "ubuntu"
+  }
+}
